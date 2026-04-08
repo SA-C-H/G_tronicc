@@ -16,12 +16,23 @@ ou
 https://admin.votredomaine.com
 ```
 
-### 2. Identifiants par défaut
+### 2. Identifiants sécurisés
 
-**Nom d'utilisateur :** `admin`
-**Mot de passe :** `btronic123`
+**⚠️ IMPORTANT :** Les identifiants sont générés automatiquement !
 
-⚠️ **Important :** Changez ces identifiants après la première connexion !
+Exécutez d'abord :
+```bash
+cd backend
+node setup-security.js
+```
+
+Le script va créer des identifiants uniques et sécurisés qui s'afficheront **UNE SEULE FOIS**.
+
+**Accès par défaut (après exécution du script) :**
+- **Nom d'utilisateur :** généré automatiquement
+- **Mot de passe :** généré automatiquement (16 caractères)
+
+🔐 **Changez ces identifiants après la première connexion !**
 
 ### 3. Configuration pour la production
 

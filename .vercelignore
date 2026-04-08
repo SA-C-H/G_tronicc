@@ -1,0 +1,19 @@
+# Ignorer uniquement les fichiers sensibles
+.env
+.env.local
+.env.development
+.env.production
+
+# Ignorer les logs
+*.log
+logs/
+
+# Ignorer les fichiers temporaires
+temp.env
+*.tmp
+
+# Ignorer les dossiers système
+.git/
+node_modules/
+.vscode/
+.idea/
